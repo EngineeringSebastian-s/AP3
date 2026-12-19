@@ -2,8 +2,8 @@ public class Polvf1 {
     private int n;
     private float Vec[];
 
-    //Metodo Constructor
-    public Polvf1 (int grado){
+    // Metodo Constructor
+    public Polvf1(int grado) {
         this.n = grado;
         this.Vec = new float[n];
     }
